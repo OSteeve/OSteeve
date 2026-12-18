@@ -1,18 +1,28 @@
 
-title: "Portfolio professionnel"
-description: "Portfolio de Data Scientist Junior – Projets, compétences et réalisations en Data Science et Intelligence Artificielle."
-author: ""
-email: ""
-url: ""
-baseurl: ""
+title: "Steeve OTTO"
+description: "Portfolio de Data Scientist Junior – Projets, compétences et réalisations en Data Science."
 
 # Configuration du site
 lang: fr-FR
 timezone: Europe/Paris
 
 # Présentation
-tagline: "Data Scientist Junior | Data Science & Intelligence Artificielle"
+tagline: "Data Scientist Junior"
+
+# Configuration Jekyll
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Plugins GitHub Pages
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 # Réseaux professionnels
-github_username: ""
-linkedin_username: ""
+github_username: "OSteeve"
+linkedin_username: "www.linkedin.com/in/steeve-otto"
+
+# Paramètres d'affichage
+show_downloads: false
