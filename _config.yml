@@ -1,0 +1,40 @@
+
+title: "Portfolio professionnel"
+description: "Portfolio de Data Scientist Junior – Projets, compétences et réalisations en Data Science et Intelligence Artificielle."
+author: ""
+email: ""
+url: ""
+baseurl: ""
+
+# Configuration du site
+lang: fr-FR
+timezone: Europe/Paris
+
+# Présentation
+tagline: "Data Scientist Junior | Data Science & Intelligence Artificielle"
+
+# Réseaux professionnels
+github_username: ""
+linkedin_username: ""
+
+# Configuration Jekyll
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Plugins GitHub Pages
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclusions
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# Paramètres d'affichage
+show_downloads: false
