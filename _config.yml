@@ -16,25 +16,3 @@ tagline: "Data Scientist Junior | Data Science & Intelligence Artificielle"
 # Réseaux professionnels
 github_username: ""
 linkedin_username: ""
-
-# Configuration Jekyll
-markdown: kramdown
-highlighter: rouge
-permalink: pretty
-
-# Plugins GitHub Pages
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
-  - jekyll-sitemap
-
-# Exclusions
-exclude:
-  - README.md
-  - Gemfile
-  - Gemfile.lock
-  - node_modules
-  - vendor
-
-# Paramètres d'affichage
-show_downloads: false
